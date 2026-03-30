@@ -10,7 +10,7 @@ The purpose of this program is to learn and establish the basics of the Java lan
 
 # Development Environment
 
-The tools used for the creation of this program were: Visual Studio Code and Microsoft dotnet tools
+The tools used for the creation of this program were: Visual Studio Code and the Java Development Kit (JDK).
 
 Programming language: Java
 
